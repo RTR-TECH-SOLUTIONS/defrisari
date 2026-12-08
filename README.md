@@ -1,8 +1,6 @@
-# Defrișări și curățare terenuri · demo
+# Defrișări România · demo
 
-Demo de prezentare (build static Astro) pentru o firmă de defrișări și curățare de terenuri cu tocător forestier,
-în București și Ilfov. Numele și logo-ul sunt placeholdere.
+Demo de prezentare (build static Astro) pentru Defrișări România, serviciul de defrișări și curățare de terenuri cu tocător
+forestier al Art Cons Rezervelor SRL, în București și Ilfov.
 
-Live:
-- varianta 1, hero cu poza utilajului: https://demo.mrwebsites.ro/defrisari/
-- varianta 2, hero cu animația (utilajul dărâmă și toacă un pom): https://demo.mrwebsites.ro/defrisari/animatie/
+Live: https://demo.mrwebsites.ro/defrisari/ (varianta aleasă, cu poza utilajului; `/animatie/` trimite acum aici).
